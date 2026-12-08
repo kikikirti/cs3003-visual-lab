@@ -7,7 +7,7 @@ export const lessons = [
   { week: 4, title: 'Genetic algorithms and ant colony optimization', visual: 'Population and routes', availability: 'planned' },
   { week: 5, title: 'A* Search', visual: 'Weighted graph + OPEN', availability: 'available', link: '#/search' },
   { week: 5, title: 'Uniform-Cost Search', visual: 'Weighted graph + OPEN', availability: 'available', link: '#/search?algorithm=ucs' },
-  { week: 5, title: 'TSP Branch and Bound', visual: 'Include/exclude tree + bounds', availability: 'planned', sequence: 2 },
+  { week: 5, title: 'TSP Branch and Bound', visual: 'Include/exclude tree + bounds', availability: 'available', link: '#/tsp', sequence: 2 },
   { week: 6, title: 'A* variants, pruning and monotone condition', visual: 'Search frontier', availability: 'planned' },
   { week: 6, title: 'Sequence alignment', visual: 'Alignment matrix', availability: 'planned' },
   { week: 7, title: 'Minimax vs Alpha–Beta', visual: 'Game tree', availability: 'available', link: '#/game' },
@@ -22,3 +22,4 @@ export const lessons = [
   { week: 11, title: 'Model-based diagnosis', visual: 'Constraint model', availability: 'planned' },
   { week: 12, title: 'Closing discussion', visual: 'Course overview', availability: 'planned' },
 ]
+
