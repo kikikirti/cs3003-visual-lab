@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Raw course materials
+course-materials/
+raw-course-materials/
